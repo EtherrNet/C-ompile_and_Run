@@ -2,7 +2,7 @@
 #
 # 'C-pile & Run' Utility
 # 
-# Version 1.0
+#
 #
 # Fast way to just complie '.C' files and run!!!
 #
@@ -25,6 +25,9 @@ default_flag="-o"
 #
 autoComplie=1
 #
+# Set whether you want to auto-run your exeutable, after compliation. 1=True 0=False
+autoRun=1
+#
 #
 #
 # program starts here
@@ -40,8 +43,11 @@ if [ $autoComplie -eq 1  ]; then
 			gcc $default_flag $default_filename $default_TBC
 	       		echo -e "$default_TBC has been complied at:"
                         pwd
-                        
-                        ./$default_filename
+
+                        if [ "$autoRun" -eq 1 ]; then
+                        ./$default_filename 
+                        fi
+                       
 		else
 			echo "Error: Default 'file-name' was not set!!!"
 			echo "Check to see of you made a mistake."
@@ -100,8 +106,11 @@ MainFunc()
 	# compile
 	gcc $FlagSet $exeFileName $fileTBC
 	echo -e "\n$fileTBC has be complied.\n"
+        
+        if [ "$autoRun" -eq 1 ]; then
+	        ./$filename        
+        fi
 
-	./$filename
 }
 
 echo "Auto complie is off, btw." #comment me if don't want to see me!!!
