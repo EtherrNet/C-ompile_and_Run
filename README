@@ -1,0 +1,12 @@
+
+'Complie & Run' a Bash Utility Script:
+
+"What does this script do?" 
+'Complies & Run' your '.C' files with ease. 
+Set the default files you want to complie and the name of the exeutable, then just run! boom! You're done.
+
+"But why? I can already use my complier in the cli." 
+True. But you can edit the script to auto complie your file/s and immediately run your files, after compliation.
+No more retyping or running through command bash history to do each command. 
+
+Just edit, 'Complie & Run'.
