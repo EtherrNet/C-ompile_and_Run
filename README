@@ -4,11 +4,36 @@
 
 
 "What does this script do?" 
-'Complies & Run' your '.C' files with ease. 
-Set the default files you want to complie, and the name of the exeutable, then just run! boom! You're done.
+'Complies & Run' your '.c' files with ease. 
+Set the default file's you want to compile, name the exeutable, then just run! boom! You're done.
 
 "But why? I can already use my complier in the cli." 
-True. But you can edit the script to auto complie your file/s and immediately run your exe, after compliation.
+True. But you can edit the script to auto complie your file's and immediately run.
 No more retyping or running through command bash history to do each command. 
 
 Just edit, 'Complie & Run'.
+
+
+
+!!!System prerequisite!!!:
+
+      Complier: gcc
+
+      Shell: Bash
+
+
+How to run:
+
+      Copy the script to the directory you're working in C (you're going to have to make copy of the script for every different C project folder, sadly D: ).
+
+      Run the script, it will walk you through setting up compiling process (manual is useful if you're compiling lots of different things, or want control).
+
+Auto-compile is off by default, edit the script to setup auto-compile.
+
+
+
+Always happy to hear feedback!
+
+This is my first real Bash script and compiling C code.
+
+
