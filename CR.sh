@@ -1,36 +1,30 @@
 #!/bin/bash
 #
 # 'Compile & Run' Bash Utility Script
-# 
+#
 #
 #
 # Fast way to just complie '.C' files and run!!!
 #
-# I premuse youre using gcc and on some flavor of a linux distro.
+# I premuse youre using gcc and bash.
+#
 #
 #
 # Set default 'to-be-complied' file/s to a '.c' file.
-#
 default_cFiles="hello.c"
 #
 # Set default 'name-of-executable' file. 
-#
 default_outName="hello"
 #
 # Set the default flag/s to your preferance. The default is '-o'
-#
 default_gccFlag="-o"
 #
 # Set whether you want to ONLY auto-complie the stated default files. 1=True 0=False
-#
 autoComplie=0
 #
 # Set whether you want to auto-run your exeutable, after compliation. 1=True 0=False
 autoRun=1
-#
-#
-#
-# program starts here
+
 
 autoFunc(){
 
@@ -205,6 +199,7 @@ manualFunc(){
 if [ "$autoComplie" -eq 1 ]; then
         autoFunc
 else
+        echo -e "\nAuto-complie is set to 0\nEdit me for more options!" # comment to hide
         manualFunc
 fi
 
